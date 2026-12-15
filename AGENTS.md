@@ -83,6 +83,12 @@ When the canonical Catalan text changes:
 
 ## Research workflow
 
+For expansions on human rights, economic concentration, conflict, migration or justice, agents must preserve freedom of expression and pluralism, differentiate voluntary migration from forced displacement, avoid portraying migrants as invaders, and distinguish empirically observed concentration from unsupported claims of coordinated intent.
+
+Never imply that cited researchers endorse the manifesto merely because their work is discussed.
+
+
+
 For research-backed additions:
 
 - prefer primary sources, peer-reviewed research, public institutions and original technical documentation
@@ -118,6 +124,7 @@ High-level analysis of these risks is allowed when it supports governance, preve
 - `DISCLAIMER.md`
 - `LICENSE.md`
 - `CITATION.cff`
+- `REFERENCES.md`
 
 ## Final principle
 
