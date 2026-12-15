@@ -1,9 +1,9 @@
 ---
 title: "Manifiesto para una civilización post-trabajo asistida por IA"
-version: "0.3.0"
+version: "0.4.0"
 status: "Borrador de trabajo"
 date_created: "2026-09-16"
-date_updated: "2026-10-02"
+date_updated: "2026-12-16"
 owner: "Albert Sanahuja Llopis"
 editorial_support: "Tete / ChatGPT"
 change_control: "Controlado"
@@ -19,10 +19,10 @@ translation_language: "es"
 
 | Campo | Valor |
 |---|---|
-| **Versión actual** | **0.3.0** |
+| **Versión actual** | **0.4.0** |
 | **Estado** | Borrador de trabajo |
 | **Fecha de creación** | 16/09/2026 |
-| **Última modificación** | 02/10/2026 |
+| **Última modificación** | 16/12/2026 |
 | **Autor y responsable editorial final** | **Albert Sanahuja Llopis** |
 | **Apoyo de redacción y estructuración** | **Tete / ChatGPT** |
 | **Aprobación de cambios oficiales** | **Albert Sanahuja Llopis** |
@@ -384,7 +384,82 @@ de
 
 Si la IA se convierte en infraestructura esencial, debería explorarse la existencia de capacidad pública, científica, cooperativa o común en cómputo, modelos, datos y servicios de IA.
 
-## 23. Pregunta central
+## 23. Poder tecnológico y riesgo de oligarquía cognitiva
+
+La concentración del poder tecnológico puede convertirse en una forma de dominación social cuando un número reducido de actores controla los recursos necesarios para desarrollar y utilizar IA avanzada. Aquí, **oligarquía tecnológica** designa un riesgo de concentración del poder económico, informativo y de decisión; no presupone un plan coordinado entre todas las empresas tecnológicas.
+
+Ese poder no depende solo de los modelos. También depende de los chips, la capacidad de cómputo, los centros de datos, la energía, los datos, los canales de distribución y las condiciones contractuales. La OCDE identifica concentraciones y barreras de entrada en distintas partes de esa cadena de valor, aunque también observa competencia entre desarrolladores de modelos ([R3](REFERENCES.md#r3)).
+
+La concentración podría permitir que parte de los beneficios sociales de la IA se transformara en dependencia económica, influencia regulatoria, exclusividad tecnológica o capacidad para condicionar servicios esenciales. También hay que evitar el extremo contrario: trasladar ese control de forma absoluta a un único Estado, organismo o plataforma mundial.
+
+Este manifiesto propone **desconcentrar la capacidad de decisión y ampliar el acceso efectivo** mediante una combinación posible de infraestructura pública y científica, proyectos cooperativos y comunes, interoperabilidad, estándares abiertos, transparencia contractual, competencia efectiva y supervisión democrática. No se trata de prohibir la iniciativa privada, sino de impedir que el conocimiento, el cómputo y las capacidades productivas se conviertan en mecanismos de dominación.
+
+> **La IA debería ampliar el poder de actuación de las personas y comunidades, no solo el poder de los actores que ya controlan la infraestructura.**
+
+## 24. Derechos humanos, pluralismo y contenidos responsables
+
+Una IA orientada al beneficio global debería tomar como referencia normativa compartida la **Declaración Universal de los Derechos Humanos** y los principios de la **Recomendación de la UNESCO sobre la ética de la IA** ([R1](REFERENCES.md#r1), [R2](REFERENCES.md#r2)). No se trata de privilegiar una ideología económica, sino de proteger derechos y dignidad en contextos políticos y culturales diferentes.
+
+Esto implica diseñar sistemas que no promuevan el racismo, la xenofobia, la discriminación, la deshumanización, la incitación a la violencia ni la persecución de colectivos. También exige evaluar sesgos en datos y resultados, proteger la privacidad y evitar que las herramientas de IA faciliten manipulación masiva, represión o explotación de personas vulnerables.
+
+**Contenido responsable no equivale a pensamiento único.** Las personas deben poder discrepar, criticar instituciones, debatir sistemas económicos y expresar opiniones legítimas. La ética de la IA debe incorporar libertad de expresión, pluralismo, proporcionalidad, contextualización y mecanismos para revisar errores. No debería convertir una preferencia política o cultural particular en una prohibición general.
+
+Una IA tampoco puede ser la única autoridad sobre qué es moralmente correcto. Las reglas aplicables a decisiones de alto impacto deben ser públicas, justificables, revisables y estar sujetas a garantías institucionales y democráticas.
+
+> **Proteger a las personas del daño no debe significar sustituir la libertad de pensamiento por una moral impuesta por una máquina.**
+
+## 25. Cooperación internacional, paz y desplazamientos forzados
+
+La IA podría contribuir a identificar y reducir factores que provocan sufrimiento evitable, conflictos y **desplazamientos forzados**. Según ACNUR, a finales de junio de 2026 había aproximadamente **118,2 millones de personas desplazadas forzosamente** por persecución, conflictos, violencia, violaciones de derechos humanos y otras alteraciones graves del orden público ([R4](REFERENCES.md#r4)).
+
+Hay que distinguir **reducir la necesidad de huir** de **restringir la libertad de migrar**. Los movimientos migratorios son fenómenos humanos diversos y no deben presentarse como «invasiones». Una sociedad más justa debería aspirar a hacer posible que las personas vivan dignamente en sus territorios cuando así lo deseen, sin negar el derecho a desplazarse, buscar protección o construir una vida en otro lugar.
+
+En este ámbito, una IA de apoyo podría integrar conocimiento climático, datos geoespaciales, disponibilidad de agua, producción agraria, energía, salud e infraestructuras para comparar escenarios de inversión y desarrollo local. También podría ayudar a evaluar necesidades humanitarias, traducir información, estudiar opciones de mediación y visibilizar los costes humanos de los conflictos.
+
+Pero **una guerra no es solo un problema de falta de información**. Intervienen intereses, decisiones políticas, dominación, territorios y relaciones de poder. Ninguna optimización matemática puede obligar a todas las partes a aceptar una solución pacífica.
+
+Las herramientas destinadas a prevenir conflictos o desplazamientos no deberían convertirse en infraestructuras de vigilancia poblacional, persecución de migrantes ni clasificación discriminatoria. La protección de las personas y la gobernanza local deben tener prioridad sobre la eficiencia estadística.
+
+> **El objetivo no es gestionar a las personas como un flujo que hay que controlar, sino reducir las injusticias que les impiden vivir con seguridad y dignidad.**
+
+## 26. Justicia razonada, explicable y revisable
+
+La **justicia lógica y coherente** no significa que exista una fórmula universal capaz de decidir automáticamente qué es justo. La lógica permite comprobar consistencia y consecuencias; por sí sola no puede escoger entre principios morales legítimos que entran en conflicto.
+
+Por ejemplo, cuando un servicio sanitario dispone de recursos limitados, priorizar la urgencia, el tiempo de espera, la vulnerabilidad o el pronóstico puede producir resultados diferentes. Una IA puede exponer esas diferencias, cuantificar efectos y detectar contradicciones, pero la decisión sobre los criterios legítimos debe corresponder a procesos humanos responsables.
+
+Un sistema de apoyo a la decisión orientado a la justicia debería incluir:
+
+- **finalidades y criterios públicos**, con restricciones explícitas de derechos humanos;
+- **datos contrastables**, con comprobación de calidad, procedencia y sesgos;
+- **alternativas e impactos**, mostrando incertidumbre, perjuicios y personas afectadas;
+- **explicaciones comprensibles**, sin confundir una justificación textual del modelo con una prueba causal completa;
+- **participación y supervisión**, incorporando colectivos afectados y expertos independientes;
+- **derecho a recurso, auditoría y reparación**, especialmente en decisiones de alto impacto.
+
+La IA podría mejorar la coherencia de algunos procedimientos, pero también podría reproducir desigualdades presentes en los datos o legitimar decisiones injustas con apariencia matemática. Por eso, **eficiencia no es sinónimo de justicia**.
+
+> **Una decisión asistida por IA solo puede aspirar a ser justa si es explicable, impugnable y asumida por responsables humanos identificables.**
+
+## 27. Referentes científicos y agenda de investigación
+
+Este manifiesto dialoga con campos de investigación existentes, sin atribuir a sus investigadores la autoría ni la aceptación de sus conclusiones.
+
+**José Ignacio Latorre**, físico teórico vinculado a la computación cuántica y a la reflexión sobre la IA, plantea en *Un nuevo contrato social* (2026) la necesidad de reconsiderar el pacto entre sociedad, entorno natural e inteligencias artificiales. Esta descripción se basa en la presentación editorial de la obra, no en una lectura exhaustiva del libro ([R7](REFERENCES.md#r7)).
+
+**Karina Gibert**, catedrática de la UPC, investiga, entre otros ámbitos, la IA explicable, la ética de la IA y los sistemas inteligentes de apoyo a la decisión. Ha advertido de los riesgos de generar decisiones injustas cuando la IA se aplica sin supervisión humana ([R5](REFERENCES.md#r5), [R6](REFERENCES.md#r6)).
+
+El manifiesto no afirma que estos investigadores compartan sus propuestas socioeconómicas. Los considera **puntos de referencia para contrastar preguntas** sobre contrato social, explicabilidad, responsabilidad y decisión humana.
+
+Una agenda de investigación aplicada podría avanzar en cuatro pasos: **definir necesidades y derechos; construir escenarios y modelos reproducibles; medir beneficios, perjuicios y concentración de poder; y someter las alternativas a deliberación pública y revisión independiente**.
+
+La pregunta investigable sería:
+
+> **¿En qué condiciones, con qué formas de gobernanza y con qué restricciones pueden los sistemas de IA ampliar el acceso a recursos, reducir desigualdades y favorecer la cooperación sin concentrar nuevas formas de poder?**
+
+Las fuentes de contexto se documentan en [REFERENCES.md](REFERENCES.md). Los principios normativos de este texto no quedan demostrados por el mero hecho de citar dichas fuentes.
+
+## 28. Pregunta central
 
 Si la tecnología permite separar progresivamente la supervivencia del trabajo obligatorio:
 
@@ -416,6 +491,11 @@ Puede obligarnos a repensar qué entendemos por civilización.
 14. El progreso debería medirse en bienestar humano y ecológico, no solo en crecimiento económico.
 15. La seguridad de la IA debería basarse en defensa en profundidad, no solo en confianza en el modelo.
 16. La gobernanza de la IA debería evitar tanto la captura corporativa como la concentración política o tecnológica.
+17. La concentración del cómputo, los datos y la infraestructura cognitiva debería evaluarse como un riesgo para la autonomía colectiva.
+18. El respeto a los derechos humanos debería guiar una IA social sin imponer uniformidad ideológica.
+19. La IA podría ayudar a prevenir conflictos y desplazamientos forzados respetando la libertad de movimiento.
+20. La justicia asistida por IA requiere criterios públicos, explicaciones, supervisión y derecho a recurso.
+21. Las propuestas del manifiesto deben contrastarse mediante investigación, evidencias y deliberación democrática.
 
 ## Hipótesis final
 
