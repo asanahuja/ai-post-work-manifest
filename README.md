@@ -14,7 +14,7 @@ The **Catalan version is the canonical source text**. Spanish and English versio
 
 ## Current status
 
-- **Version:** 0.3.0
+- **Version:** 0.4.0
 - **Status:** Working draft
 - **Canonical repository:** https://github.com/asanahuja/ai-post-work-manifest
 - **Author and final editorial responsibility:** Albert Sanahuja Llopis
@@ -40,6 +40,11 @@ The manifesto explores, among other questions:
 - AI safety, alignment and defence in depth
 - governance without regulatory or corporate capture
 - concentration of compute, data and cognitive power
+- technological oligarchies and regulatory capture risks
+- human rights, non-discrimination and pluralism
+- prevention of forced displacement and support for international cooperation and peace
+- explainable, accountable and appealable AI-assisted justice
+- scientific dialogue with research by José Ignacio Latorre and Karina Gibert (without implying endorsement)
 
 ## Academic and theoretical nature
 
@@ -52,7 +57,7 @@ Statements in the manifesto should be read according to their nature:
 - **scenarios** are possibilities, not predictions
 - **open questions** are deliberately unresolved
 
-See [DISCLAIMER.md](DISCLAIMER.md) for the publication disclaimer.
+See [DISCLAIMER.md](DISCLAIMER.md) for the publication disclaimer and [REFERENCES.md](REFERENCES.md) for source verification, limits of evidence and open research topics.
 
 ## Governance
 
