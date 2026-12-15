@@ -1,9 +1,9 @@
 ---
 title: "AI-Assisted Post-Work Civilization Manifesto"
-version: "0.3.0"
+version: "0.4.0"
 status: "Working draft"
 date_created: "2026-09-16"
-date_updated: "2026-10-02"
+date_updated: "2026-12-16"
 owner: "Albert Sanahuja Llopis"
 editorial_support: "Tete / ChatGPT"
 change_control: "Controlled"
@@ -19,10 +19,10 @@ translation_language: "en"
 
 | Field | Value |
 |---|---|
-| **Current version** | **0.3.0** |
+| **Current version** | **0.4.0** |
 | **Status** | Working draft |
 | **Created** | 2026-09-16 |
-| **Last updated** | 2026-10-02 |
+| **Last updated** | 2026-12-16 |
 | **Author and final editorial authority** | **Albert Sanahuja Llopis** |
 | **Drafting and structuring support** | **Tete / ChatGPT** |
 | **Approval of official changes** | **Albert Sanahuja Llopis** |
@@ -350,7 +350,82 @@ from
 
 If AI becomes essential infrastructure, public, scientific, cooperative or common capacity in compute, models, data and AI services should be explored.
 
-## 23. Central question
+## 23. Technological power and the risk of a cognitive oligarchy
+
+Concentrated technological power can become a form of social domination when a small number of actors control the resources required to develop and use advanced AI. Here, **technological oligarchy** denotes a risk of concentrated economic, informational and decision-making power; it does not presume a coordinated plan among all technology companies.
+
+Such power does not depend on models alone. It also rests on chips, computing capacity, data centres, energy, data, distribution channels and contractual terms. The OECD identifies concentration and entry barriers across parts of this value chain while also observing competition among model developers ([R3](REFERENCES.md#r3)).
+
+Concentration could turn some of AI's potential social benefits into economic dependency, regulatory influence, technological exclusivity or leverage over essential services. The opposite extreme must also be avoided: transferring absolute control to a single state, institution or global platform.
+
+This manifesto proposes **distributing decision-making power more widely and expanding effective access** through possible combinations of public and scientific infrastructure, cooperative and commons-based projects, interoperability, open standards, contractual transparency, effective competition and democratic oversight. The aim is not to prohibit private initiative, but to prevent knowledge, compute and productive capacity from becoming mechanisms of domination.
+
+> **AI should expand the agency of people and communities, not only the power of those who already control the infrastructure.**
+
+## 24. Human rights, pluralism and responsible content
+
+AI intended to benefit humanity should draw on the **Universal Declaration of Human Rights** and the **UNESCO Recommendation on the Ethics of Artificial Intelligence** as shared normative references ([R1](REFERENCES.md#r1), [R2](REFERENCES.md#r2)). The purpose is not to privilege a particular economic ideology, but to protect dignity and rights across different political and cultural contexts.
+
+This requires systems designed not to promote racism, xenophobia, discrimination, dehumanization, incitement to violence or persecution of groups. It also requires evaluating biases in data and outputs, protecting privacy and preventing AI tools from facilitating mass manipulation, repression or exploitation of vulnerable people.
+
+**Responsible content does not mean enforced uniformity of thought.** People must remain free to disagree, criticize institutions, debate economic systems and express legitimate views. AI ethics must encompass freedom of expression, pluralism, proportionality, context and mechanisms for correcting mistakes. A particular political or cultural preference should not become a general prohibition.
+
+AI must not become the sole authority on what is morally right. Rules governing high-impact decisions should be public, justifiable, reviewable and subject to democratic and institutional safeguards.
+
+> **Protecting people from harm must not mean replacing freedom of thought with morality imposed by a machine.**
+
+## 25. International cooperation, peace and forced displacement
+
+AI could help identify and reduce factors that cause avoidable suffering, conflict and **forced displacement**. According to UNHCR, approximately **118.2 million people were forcibly displaced** at the end of June 2026 because of persecution, conflict, violence, human rights violations and other serious disturbances of public order ([R4](REFERENCES.md#r4)).
+
+We must distinguish **reducing the need to flee** from **restricting the freedom to migrate**. Migration takes many human forms and should not be portrayed as an “invasion.” A more just society should enable people to live with dignity in their home regions if they choose, while respecting the right to move, seek protection and build a life elsewhere.
+
+In this context, supportive AI could integrate climate knowledge, geospatial data, water availability, agricultural production, energy, healthcare and infrastructure to compare local investment and development scenarios. It could also help assess humanitarian needs, translate information, explore mediation options and make the human costs of conflict visible.
+
+But **war is not merely a problem of missing information**. It involves interests, political decisions, domination, territory and power relations. Mathematical optimization cannot force every party to accept a peaceful outcome.
+
+Tools intended to prevent conflict or displacement should not become population-surveillance infrastructure, instruments for persecuting migrants or discriminatory classification systems. Protecting people and preserving local governance must take precedence over statistical efficiency.
+
+> **The aim is not to manage people as flows to be controlled, but to reduce the injustices that prevent them from living safely and with dignity.**
+
+## 26. Reasoned, explainable and reviewable justice
+
+**Logical and coherent justice** does not imply a universal formula capable of automatically deciding what is fair. Logic can test consistency and consequences; it cannot, by itself, choose among legitimate but conflicting moral principles.
+
+For example, when a healthcare service has scarce resources, prioritizing urgency, waiting time, vulnerability or clinical prognosis can yield different outcomes. AI can expose these differences, quantify impacts and identify contradictions, but legitimate criteria must be determined through accountable human processes.
+
+Justice-oriented decision support should include:
+
+- **public purposes and criteria**, with explicit human-rights constraints;
+- **verifiable data**, including checks on quality, provenance and bias;
+- **alternatives and impacts**, showing uncertainty, harms and affected groups;
+- **understandable explanations**, without mistaking a model's textual justification for complete causal proof;
+- **participation and oversight**, involving affected communities and independent experts;
+- **rights of appeal, audit and remedy**, especially for high-impact decisions.
+
+AI might improve consistency in some procedures, but it can also reproduce inequalities in training data or legitimize unjust outcomes with a mathematical appearance. Therefore, **efficiency is not the same as justice**.
+
+> **AI-assisted decisions can aspire to fairness only when they are explainable, challengeable and owned by identifiable human decision-makers.**
+
+## 27. Scientific references and research agenda
+
+This manifesto engages with existing research fields without attributing authorship or agreement with its conclusions to the researchers discussed.
+
+**José Ignacio Latorre**, a theoretical physicist working in quantum computing and reflection on AI, argues in *Un nuevo contrato social* (2026) for revisiting the relationship between society, the natural environment and artificial intelligences. This description is based on the publisher's presentation, not on a comprehensive reading of the book ([R7](REFERENCES.md#r7)).
+
+**Karina Gibert**, a full professor at UPC, works in areas including explainable AI, AI ethics and intelligent decision support systems. She has warned about unfair decisions that may result when AI is used without human oversight ([R5](REFERENCES.md#r5), [R6](REFERENCES.md#r6)).
+
+The manifesto does not claim that these researchers endorse its socioeconomic proposals. They are **reference points for examining questions** about the social contract, explainability, responsibility and human decision-making.
+
+An applied research agenda could proceed in four steps: **define needs and rights; construct reproducible scenarios and models; measure benefits, harms and concentrations of power; and subject alternatives to public deliberation and independent review**.
+
+A researchable question would be:
+
+> **Under what conditions, governance arrangements and constraints can AI systems expand access to resources, reduce inequality and support cooperation without concentrating new forms of power?**
+
+Contextual sources are documented in [REFERENCES.md](REFERENCES.md). Citing these sources does not, by itself, prove this text's normative claims.
+
+## 28. Central question
 
 If technology allows us to progressively separate survival from compulsory work:
 
@@ -382,6 +457,11 @@ It may force us to rethink what we mean by civilization.
 14. Progress should be measured in human and ecological wellbeing, not only economic growth.
 15. AI safety should rely on defence in depth, not trust in the model alone.
 16. AI governance should resist corporate, political and technological capture.
+17. Concentration of compute, data and cognitive infrastructure should be assessed as a risk to collective autonomy.
+18. Respect for human rights should guide socially beneficial AI without imposing ideological uniformity.
+19. AI could help prevent conflict and forced displacement while respecting freedom of movement.
+20. AI-assisted justice requires public criteria, explanations, oversight and rights of appeal.
+21. The manifesto's proposals must be tested through research, evidence and democratic deliberation.
 
 ## Final hypothesis
 
