@@ -1,9 +1,9 @@
 ---
 title: "Manifest per a una civilització post-treball assistida per IA"
-version: "0.3.0"
+version: "0.4.0"
 status: "Esborrany de treball"
 date_created: "2026-09-16"
-date_updated: "2026-10-02"
+date_updated: "2026-12-16"
 owner: "Albert Sanahuja Llopis"
 editorial_support: "Tete / ChatGPT"
 change_control: "Controlat"
@@ -18,10 +18,10 @@ canonical_language: "ca"
 
 | Camp | Valor |
 |---|---|
-| **Versió actual** | **0.3.0** |
+| **Versió actual** | **0.4.0** |
 | **Estat** | Esborrany de treball |
 | **Data de creació** | 16/09/2026 |
-| **Última modificació** | 02/10/2026 |
+| **Última modificació** | 16/12/2026 |
 | **Autor i responsable editorial final** | **Albert Sanahuja Llopis** |
 | **Suport de redacció i estructuració** | **Tete / ChatGPT** |
 | **Aprovació de canvis oficials** | **Albert Sanahuja Llopis** |
@@ -383,7 +383,82 @@ de
 
 Si la IA esdevé infraestructura essencial, s'hauria d'explorar l'existència de capacitat pública, científica, cooperativa o comuna en compute, models, dades i serveis d'IA.
 
-## 23. Pregunta central
+## 23. Poder tecnològic i risc d'oligarquia cognitiva
+
+La concentració del poder tecnològic pot convertir-se en una forma de dominació social quan un nombre reduït d'actors controla els recursos necessaris per desenvolupar i utilitzar IA avançada. Aquí, **oligarquia tecnològica** designa un risc de concentració del poder econòmic, informatiu i de decisió; no pressuposa un pla coordinat entre totes les empreses tecnològiques.
+
+Aquest poder no depèn només dels models. També depèn dels xips, la capacitat de còmput, els centres de dades, l'energia, les dades, els canals de distribució i les condicions contractuals. L'OCDE identifica concentracions i barreres d'entrada en diverses parts d'aquesta cadena de valor, tot i observar també competència entre desenvolupadors de models ([R3](REFERENCES.md#r3)).
+
+La concentració podria permetre que una part dels beneficis socials de la IA es transformés en dependència econòmica, influència reguladora, exclusivitat tecnològica o capacitat de condicionar serveis essencials. També cal evitar l'extrem oposat: traslladar aquest control de manera absoluta a un únic Estat, organisme o plataforma mundial.
+
+Aquest manifest proposa **desconcentrar la capacitat de decisió i ampliar l'accés efectiu** a través d'una combinació possible d'infraestructura pública i científica, projectes cooperatius i comuns, interoperabilitat, estàndards oberts, transparència contractual, competència efectiva i supervisió democràtica. No es tracta de prohibir la iniciativa privada, sinó d'impedir que el coneixement, el còmput i les capacitats productives esdevinguin mecanismes de dominació.
+
+> **La IA hauria d'ampliar el poder d'actuació de les persones i comunitats, no només el poder dels actors que ja controlen la infraestructura.**
+
+## 24. Drets humans, pluralisme i continguts responsables
+
+Una IA orientada al benefici global hauria de prendre com a referència normativa compartida la **Declaració Universal dels Drets Humans** i els principis de la **Recomanació de la UNESCO sobre l'ètica de la IA** ([R1](REFERENCES.md#r1), [R2](REFERENCES.md#r2)). No és una qüestió de privilegiar una ideologia econòmica, sinó de protegir drets i dignitat en contextos polítics i culturals diferents.
+
+Això implica dissenyar sistemes que no promoguin el racisme, la xenofòbia, la discriminació, la deshumanització, la incitació a la violència ni la persecució de col·lectius. També exigeix avaluar biaixos en dades i resultats, protegir la privacitat i evitar que les eines d'IA facilitin manipulació massiva, repressió o explotació de persones vulnerables.
+
+**Contingut responsable no equival a pensament únic.** Les persones han de poder discrepar, criticar institucions, debatre sistemes econòmics i expressar opinions legítimes. L'ètica de la IA ha d'incorporar llibertat d'expressió, pluralisme, proporcionalitat, contextualització i mecanismes per revisar errors. No hauria de convertir una preferència política o cultural particular en una prohibició general.
+
+Una IA tampoc no pot ser l'única autoritat sobre què és moralment correcte. Cal que les regles aplicables a decisions d'alt impacte siguin públiques, justificables, revisables i subjectes a garanties institucionals i democràtiques.
+
+> **Protegir les persones davant el dany no ha de significar substituir la llibertat de pensament per una moral imposada per una màquina.**
+
+## 25. Cooperació internacional, pau i desplaçaments forçats
+
+La IA podria contribuir a identificar i reduir factors que provoquen patiment evitable, conflictes i **desplaçaments forçats**. Segons ACNUR, a finals de juny de 2026 hi havia aproximadament **118,2 milions de persones desplaçades forçosament** per persecució, conflictes, violència, violacions de drets humans i altres alteracions greus de l'ordre públic ([R4](REFERENCES.md#r4)).
+
+Cal distingir **reduir la necessitat de fugir** de **restringir la llibertat de migrar**. Els moviments migratoris són fenòmens humans diversos i no s'han de presentar com a «invasions». Una societat més justa hauria d'aspirar a fer possible que les persones visquin dignament als seus territoris quan així ho desitgin, sense negar el dret a moure's, buscar protecció o construir una vida en un altre lloc.
+
+En aquest àmbit, una IA de suport podria integrar coneixement climàtic, dades geoespacials, disponibilitat d'aigua, producció agrària, energia, salut i infraestructura per comparar escenaris d'inversió i desenvolupament local. També podria ajudar a avaluar necessitats humanitàries, traduir informació, estudiar opcions de mediació i fer visibles els costos humans dels conflictes.
+
+Però **una guerra no és només un problema de manca d'informació**. Hi intervenen interessos, decisions polítiques, dominació, territoris i relacions de poder. Cap optimització matemàtica pot obligar totes les parts a acceptar una solució pacífica.
+
+Les eines destinades a prevenir conflictes o desplaçaments no haurien de convertir-se en infraestructures de vigilància poblacional, persecució de migrants ni classificació discriminatòria. La protecció de les persones i la governança local han de tenir prioritat sobre l'eficiència estadística.
+
+> **L'objectiu no és gestionar les persones com un flux que cal controlar, sinó reduir les injustícies que els impedeixen viure amb seguretat i dignitat.**
+
+## 26. Justícia raonada, explicable i revisable
+
+La **justícia lògica i coherent** no significa que existeixi una fórmula universal capaç de decidir automàticament què és just. La lògica permet comprovar consistència i conseqüències; no pot, per si sola, escollir entre principis morals legítims que entren en conflicte.
+
+Per exemple, quan un servei sanitari disposa de recursos limitats, prioritzar l'urgència, el temps d'espera, la vulnerabilitat o el pronòstic pot donar resultats diferents. Una IA pot exposar aquestes diferències, quantificar efectes i detectar contradiccions, però la decisió sobre els criteris legítims ha de correspondre a processos humans responsables.
+
+Un sistema de suport a la decisió orientat a la justícia hauria d'incloure:
+
+- **finalitats i criteris públics**, amb restriccions explícites de drets humans;
+- **dades contrastables**, amb comprovació de qualitat, procedència i biaixos;
+- **alternatives i impactes**, mostrant incertesa, perjudicis i persones afectades;
+- **explicacions comprensibles**, sense confondre una justificació textual del model amb una prova causal completa;
+- **participació i supervisió**, incorporant col·lectius afectats i experts independents;
+- **dret a recurs, auditoria i reparació**, especialment en decisions d'alt impacte.
+
+La IA podria millorar la coherència d'alguns procediments, però també podria reproduir desigualtats de les dades o legitimar decisions injustes amb aparença matemàtica. Per això, **eficiència no és sinònim de justícia**.
+
+> **Una decisió assistida per IA només pot aspirar a ser justa si és explicable, impugnable i assumida per responsables humans identificables.**
+
+## 27. Referents científics i agenda de recerca
+
+Aquest manifest dialoga amb camps de recerca existents, sense atribuir als seus investigadors l'autoria ni l'acceptació de les seves conclusions.
+
+**José Ignacio Latorre**, físic teòric vinculat a la computació quàntica i a la reflexió sobre la IA, planteja a *Un nuevo contrato social* (2026) la necessitat de reconsiderar el pacte entre societat, entorn natural i intel·ligències artificials. Aquesta descripció es basa en la presentació editorial de l'obra, no en una lectura exhaustiva del llibre ([R7](REFERENCES.md#r7)).
+
+**Karina Gibert**, catedràtica de la UPC, investiga entre altres àmbits la IA explicable, l'ètica de la IA i els sistemes intel·ligents de suport a la decisió. Ha advertit dels riscos de generar decisions injustes quan la IA s'aplica sense supervisió humana ([R5](REFERENCES.md#r5), [R6](REFERENCES.md#r6)).
+
+El manifest no afirma que aquests investigadors comparteixin les seves propostes socioeconòmiques. Els considera **punts de referència per contrastar preguntes** sobre contracte social, explicabilitat, responsabilitat i decisió humana.
+
+Una agenda de recerca aplicada podria avançar en quatre passos: **definir necessitats i drets; construir escenaris i models reproduïbles; mesurar beneficis, perjudicis i concentració de poder; i sotmetre les alternatives a deliberació pública i revisió independent**.
+
+La pregunta investigable seria:
+
+> **En quines condicions, amb quines formes de governança i amb quines restriccions poden els sistemes d'IA ampliar l'accés a recursos, reduir desigualtats i afavorir la cooperació sense concentrar noves formes de poder?**
+
+Les fonts de context es documenten a [REFERENCES.md](REFERENCES.md). Els principis normatius d'aquest text no queden demostrats pel sol fet de citar aquestes fonts.
+
+## 28. Pregunta central
 
 Si la tecnologia permet separar progressivament la supervivència del treball obligatori:
 
@@ -415,6 +490,11 @@ Pot obligar-nos a repensar què entenem per civilització.
 14. El progrés s'hauria de mesurar en benestar humà i ecològic, no només en creixement econòmic.
 15. La seguretat de la IA hauria de basar-se en defensa en profunditat, no només en confiança en el model.
 16. La governança de la IA hauria d'evitar tant la captura corporativa com la concentració política o tecnològica.
+17. La concentració del còmput, les dades i la infraestructura cognitiva s'hauria d'avaluar com un risc per a l'autonomia col·lectiva.
+18. El respecte als drets humans hauria de guiar una IA social sense imposar uniformitat ideològica.
+19. La IA podria ajudar a prevenir conflictes i desplaçaments forçats respectant la llibertat de moviment.
+20. La justícia assistida per IA requereix criteris públics, explicacions, supervisió i dret a recurs.
+21. Les propostes del manifest han de contrastar-se mitjançant recerca, evidències i deliberació democràtica.
 
 ## Hipòtesi final
 
